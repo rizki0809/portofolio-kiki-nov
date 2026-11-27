@@ -307,7 +307,7 @@ export const journey: JourneyStep[] = [
     title: "Full-Stack Software Engineer Bootcamp at RevoU",
     description:
       "Completed a Full-Stack Software Engineer Bootcamp at RevoU, where I learned and practiced full-stack web development, covering frontend development, backend development, and database management. Built web applications using modern technologies and applied these skills through hands-on projects.",
-    tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "NestJS", "Node.js", "REST API", "JWT", "PostgreSQL", "Prisma ORM",,"Project-based learning"],
+    tags: ["React", "Next.js", "TypeScript", "Tailwind CSS", "NestJS", "Node.js", "REST API", "JWT", "PostgreSQL", "Prisma ORM", "Project-based learning"],
     icon: "layers",
     // current: true,
   },
